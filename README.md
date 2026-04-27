@@ -147,14 +147,6 @@ for src in Path("samples").glob("*.mp4"):
 | 영상 처리 | OpenCV 4.13, NumPy 2.4 |
 | UI | Streamlit 1.56 |
 
-## 로드맵
-
-- [ ] 빨강 외 임의 소스 색상 마스킹 옵션
-- [ ] 배경 음악·오디오 트랙 보존(현재 무음 출력)
-- [ ] CLI 진입점 (`vcc convert ...`)
-- [ ] GIF / WebM 출력 지원
-- [ ] 색상 그라데이션·다중 타깃 매핑
-
 ## License
 
-MIT — 자유롭게 사용·수정·배포할 수 있습니다.
+이 프로젝트는 [MIT License](LICENSE)로 배포됩니다.
