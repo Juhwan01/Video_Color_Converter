@@ -1,0 +1,10 @@
+[project]
+name = "video-color-converter"
+version = "0.1.0"
+description = "Recolor red workout target zones in videos to your team's signature color."
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.4.4",
+    "opencv-python>=4.13.0.92",
+    "streamlit>=1.56.0",
+]

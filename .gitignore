@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# uv
+.uv-cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code / OMC tool state (local, user-specific)
+.claude/
+.omc/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project
+output/
+*.mp4
+*.mov
+*.m4v
+
+# Streamlit
+.streamlit/secrets.toml
